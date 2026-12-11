@@ -8,7 +8,8 @@
     "build": "tsc --noEmit && vite build --base ./ --target esnext",
     "preview": "vite preview --host 127.0.0.1 --port 8765",
     "serve": "node scripts/static-server.cjs",
-    "verify": "node tests/run-verify.cjs"
+    "verify": "node tests/run-verify.cjs",
+    "verify:ruling": "node tests/run-ruling-verify.cjs"
   },
   "dependencies": {
     "@vitejs/plugin-react": "4.4.1",

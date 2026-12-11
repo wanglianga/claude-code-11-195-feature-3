@@ -306,3 +306,270 @@ select:disabled {
   color: var(--muted);
   margin: 0;
 }
+
+/* —— 判读口径试算台 —— */
+.ruling-panel {
+  padding: 10px 12px;
+}
+
+.ruling-head h2 {
+  margin: 0;
+  font-size: 17px;
+}
+
+.ruling-head .sub {
+  margin: 2px 0 8px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.ruling-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.threshold-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+}
+
+#trial-level {
+  width: 210px;
+}
+
+#trial-level-value {
+  min-width: 2.2em;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.legacy-mark {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.scope-switch {
+  display: flex;
+  gap: 6px;
+}
+
+.scope-switch button {
+  font-size: 12px;
+  padding: 4px 8px;
+}
+
+.scope-switch button.scope-active,
+.apply-list button.scope-active {
+  background: var(--accent);
+  color: var(--accent-ink);
+  border-color: var(--accent);
+}
+
+#trial-apply {
+  background: var(--accent);
+  color: var(--accent-ink);
+  border-color: var(--accent);
+  font-weight: 700;
+  margin-left: auto;
+}
+
+.ruling-status {
+  margin: 8px 0 2px;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.scope-notice {
+  margin: 0 0 8px;
+  color: #8a6d1a;
+  font-size: 12px;
+}
+
+.ruling-summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.trial-counts {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 12px;
+}
+
+.trial-counts th,
+.trial-counts td {
+  border: 1px solid var(--line);
+  padding: 3px 5px;
+  text-align: right;
+}
+
+.trial-counts th:first-child,
+.trial-counts td:first-child {
+  text-align: left;
+}
+
+.transition-box h3,
+.apply-box h3,
+.ledger-box h3 {
+  margin: 0 0 6px;
+  font-size: 13px;
+}
+
+#trial-transitions {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+#trial-transitions li {
+  display: flex;
+  gap: 5px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 2px 7px;
+  background: #f4f7f4;
+  font-size: 12px;
+}
+
+.trans-count {
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.scope-total {
+  margin: 6px 0 0;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.list-title {
+  margin: 6px 0 4px;
+  font-size: 13px;
+}
+
+.trial-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  overflow-y: auto;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #fbfdfb;
+}
+
+.trial-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 8px;
+  border-bottom: 1px solid #e7ece7;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.trial-row .cell-card {
+  font-weight: 700;
+  min-width: 92px;
+}
+
+.trial-row .cell-rev {
+  color: var(--muted);
+  min-width: 26px;
+}
+
+.trial-row .cell-change {
+  min-width: 130px;
+}
+
+.trial-row .cell-scores {
+  color: var(--muted);
+}
+
+.trial-row .cell-edge {
+  margin-left: auto;
+  background: var(--tag-light);
+  border-radius: 999px;
+  padding: 1px 8px;
+  font-size: 11px;
+}
+
+.trial-empty {
+  padding: 12px;
+  color: var(--muted);
+}
+
+.ruling-bottom {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.trial-receipt {
+  display: block;
+  font-weight: 700;
+  font-size: 12px;
+  margin-bottom: 6px;
+}
+
+.apply-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  max-height: 96px;
+  overflow: auto;
+}
+
+.apply-list li button {
+  width: 100%;
+  text-align: left;
+  font-size: 12px;
+  margin-bottom: 4px;
+}
+
+.apply-detail {
+  margin-top: 6px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 6px 8px;
+  background: #f4f7f4;
+}
+
+.apply-detail h4 {
+  margin: 0 0 4px;
+  font-size: 12px;
+}
+
+.ledger-table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 11px;
+}
+
+.ledger-table th,
+.ledger-table td {
+  border: 1px solid var(--line);
+  padding: 2px 4px;
+  text-align: right;
+}
+
+.ledger-table th:first-child,
+.ledger-table td:first-child {
+  text-align: left;
+}
+
+@media (max-width: 880px) {
+  .ruling-summary,
+  .ruling-bottom {
+    grid-template-columns: 1fr;
+  }
+}

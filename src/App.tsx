@@ -20,6 +20,7 @@ import {
 import { networkBytesReceived } from './evidence/stripStore';
 import { QUESTION_COUNT, bandsForQuestion } from './evidence/geometry';
 import { usePaperView } from './evidence/usePaperView';
+import { TrialDesk } from './ruling/TrialDesk';
 
 interface DeskSelection {
   card: CardId;
@@ -92,6 +93,8 @@ export function App() {
         <h1>答题卡疑点复核台</h1>
         <p className="sub">从疑点单进入题目，核对四条扫描带拼成的原始纸面后再改判</p>
       </header>
+
+      <TrialDesk />
 
       <section className="panel controls" aria-label="纸面选择">
         <label>
